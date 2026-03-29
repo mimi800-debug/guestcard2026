@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Südtirol Guest Pass · Passeiertal 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #1a6b3c;
+      --green-light: #e8f3ed;
+      --gold: #c8922a;
+      --bg: #f5f0e8;
+      --text: #1c1c1c;
+      --muted: #7a7a72;
+      --card: #ffffff;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: var(--green);
+      padding: 36px 20px 28px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 30 L30 0 L60 30 L30 60Z' fill='none' stroke='rgba(255,255,255,0.04)' stroke-width='1'/%3E%3C/svg%3E") repeat;
+      pointer-events: none;
+    }
+    header .tag {
+      display: inline-block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 10px;
+    }
+    header h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 30px;
+      color: #fff;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.65);
+    }
+
+    /* ── LAYOUT ── */
+    main {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 20px 16px 60px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 24px 0 12px;
+    }
+
+    /* ── GUEST CARDS ── */
+    .guest-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+      border: 1px solid rgba(0,0,0,0.05);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .guest-card:active { transform: scale(0.98); }
+
+    .guest-info { flex: 1; min-width: 0; }
+    .guest-name {
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .guest-family {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    .btns { display: flex; gap: 6px; flex-shrink: 0; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: opacity 0.15s;
+    }
+    .btn:active { opacity: 0.75; }
+
+    .btn-pass {
+      background: var(--green);
+      color: #fff;
+    }
+    .btn-pdf {
+      background: var(--green-light);
+      color: var(--green);
+    }
+
+    /* ── FAMILY GROUP HEADERS ── */
+    .family-header {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.5px;
+      padding: 10px 0 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .family-header::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: #e0d8ca;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 0 20px 40px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    footer a { color: var(--green); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="tag">Passeiertal · Saison 2026</div>
+  <h1>🏔 Südtirol<br>Guest Pass</h1>
+  <p>Passeiertal Premium Card</p>
+</header>
+
+<main>
+  <p class="section-label">Alle Pässe</p>
+
+  <!-- SPERBER -->
+  <div class="family-header">Familie Sperber</div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Hermann Sperber</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=adntKSWDOMokm4E1eBI9bSHOSnFBjBDRzVCIrVg9L3UitHY8qkI8a-UsyDM8t8aZkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=GonfN8i9-OaRxAMA0Xb-N7aJ3U0tv60eXEaQ85zLVMIsta9vG1i74A6yrbLZYvvYHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Edeltraud Sperber</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=El0gAqVPex5GwcHJfLrWzoFrrOmMergoH8M7VeamMHTWmBSD6nFH3HUfv81GFhLUkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=dI6eF-Abn1L364tYc4xMkQTL86m28xd_ABmW35yAQrvnfFdfJ0ALE3eDsOvJi-FoHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Irene Sperber</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=BG8nmXR2BZt95sA6oob8nWH-HANrDqcCqcbjigh7Gd67M5zRF5VPcBLn_e6SWIBlkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=jmaXdniGpkONVh25BOwGLGoJR6yEpwn6ZrsM8zBsm88Pnj7c9FHr_YAjShXh6nljHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Florian Sperber</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=-EniagDiiJbIOZpqL2FpdGB0Vqikl7y3peiW8vrF8MBwF3qqy3Av48fwdzYGltn7kNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=oqump7iJLO9Mt7c4jvNPsuFe5LlYYNJQEidgKmpfO8dktoNDdiBdWoaY-XA66-gxHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Christina Sperber</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=_KMCAFDSmghF8qsbpn1kNL_MTfwJqx1SKlOkItjW0tQdPTTGNHY-l_2JXj8JUq1gkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=GGCt0_kYplx3Q3hKAvxQSdqd8ipky5zzJff-uRScOWYMrgF6vBMC7A-cOtKgYnKMHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Johannes Sperber</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=mmNBKHFPN07wndkxQ1NmG0tFSUevShMTmkEK_spC3pb9S_kggtGQlFQFFcMSvCoCkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=FZxe0GKK8kyozNoyrhGwVqycpNU6v252ewSF0J3bYHUmLBzTxPUI9BUjJULMtEMAHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Daniela Sperber</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=pDlpAx7p5yPygodYY94eN0hzo9ZCWZ1gJfA7dvciRO59D2rq_CVMyuRdxHs38dFnkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=uXZGrIAK2O6ZiZ-amwDmJbH5MbaMj-TdGGVwuf7iIpin-S2XjL_0LiKtMKVDaiqnHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Jonah Sperber</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=zmbg6okgYvy-visqnvL-9kOM4t6UHsUr7aX7QyWqf-DL_6GDIu3l0b5mTZpE9i03kNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=rWr1Wl9BVYm051jGR4_56ZcSBOhIrwQAXckVW_XaoGueFBHIXDI_Uxqo9M0F1kA9HCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Antonia Sperber</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=W_vkYRC8g0t8Liz2MJnVxwQRHzItJKi1NFTcPqnAsfPEtiX0a1c338VlUxkdn4zAkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=BPGPxJ124Z-yMoyP274sfithQaUcTlIMsh7rYmNAVXjctrWZDNH24X0TLkZtED_BHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <!-- BEER -->
+  <div class="family-header">Familie Beer</div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Christoph Beer</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=u6aJnm2C784kE6w4B8az4H4yTfJdP2j_V6P9rOIjHl_1Il1-3Lha84SDY-XDeeb3kNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=Ib5dqTMn5IiLZylKrSErl8RbjRL2q_UMPufb84eDciO5r2MLxL4KrE__uge5PC7FHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Stefanie Beer</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=fHdB2tIKc-wDZGFnYqNkLlJhOoGNORXTVsioQqE0Q650LDHflK1nk_uRf-68an1dkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=7dHPhRdUk9eML0w96afhKyQboCRSHaQAGlW2ELDMjuPN6I73OoMd7-DmCRxMu0v0HCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Emil Beer</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=qo9vV6kjdpChW0f6G9y6t0Y0ksf4ldjaF6cQkpBWkQbRTQLGaYCngHQQnV0Bx1a2kNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=dfEo_KEVJCRw2n-0RRhCgxaLuBlJrLnBa0seU9zfX1K7R3QgWWpY-FHgiYL5R4eWHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Anton Beer</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=UnZJ4AyA3GyaGGHz96njNM9RuvF6df4jVwDDY01ylXwDJZxGuj1pF3u8_3F5ykTNkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=2cf78W9V1HPvOxzSjdyb2JfH0nHUhGq77IYK6ACOXeJgGwbfmd-EfeUBXV5xiV5jHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <!-- BAUER -->
+  <div class="family-header">Familie Bauer</div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Christian Bauer</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=AFff9XFcCzgsrvSJPKqsCfwISRAo-962iPgn8qdJX47eMlUvXmBQaky8F4eaaGjqkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=3petp9udiFn7Jw2MBijYbQN4kFV6TTuJ27AnHEfx5sMtyRUnarRYieXV73d5mQCzHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Amelie Bauer</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=wuq5RnUq1iR1T5J5qOoE67duA0-9HTU081PSPMWO3FRbhdtSDM-qcZpAiknBe9dqkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=sxGsjq6v6tDd1RfnlvIvd-HSRzji8e1VVKlm6wA2T1vOZO74mRFxFO8AO2-3_ILyHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <!-- GIERISCH -->
+  <div class="family-header">Familie Gierisch</div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Stefan Gierisch</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=ePBT-rOAP8QWrW9E5JVS1rS9eMJbWOP96fO33bIltRS5NzoG70MQ9EmtruAD8UAMkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=opBPBifV99L4qckmzAjFYRdfGLojfEkh75_6oYugQPiMXieRwc8fE7D-95uKpsFdHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Elisabeth Gierisch</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=zOiPULNC625pNO6tPEtESew6_tpeto0ImVmzCbYAwDzJQzfT00B0lt49D1p_yhf_kNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=RN7HdBCNqxJNfxK3PvINuBtDghJGs2nSSTe5XPoZgKz08TUikqMGP-tFUvdI1uHHHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <!-- HECHT -->
+  <div class="family-header">Familie Hecht</div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Winfried Hecht</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=VL3jdVXqUAHGgj6NIKpptkDo3b1Xw_jetIMeg9xPe6WMY2AokExaPkwCxrmYwPGrkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=wrO64n0JI5XNH8XxyR5dsICToahYq2-LVmJ8gMnK5rzXlM2Jt7yrg5Cn0Hhmqvb2HCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Cornelia Tober-Hecht</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=u3Z4uA60gjjmPi0Kbc5rYu1XM6exAgJaPv2xTD3JGllq4y-R8HBMyqLD-eTkEVKAkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=09g7saYVbjjmUvNFlh-DiEJToP9aDZE-UMKcP4q3ojj4BLeJZL45JiTDj0JM14tsHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <!-- KÜHNL -->
+  <div class="family-header">Familie Kühnl</div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Bernhard Kühnl</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=awrF9eBnCgmlGvjwX4c1ehf2CLIDEvhx7EQFNpHjOnvJgakRVpVGRhehWpN2iw2NkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=xvBfybRDoe3D22asIKLwRYrwWjFP1cgGaXoVKylC4zVeUie_ni0fdrXl_IKgEjOXHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Monika Kühnl</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=q71wnQmJq73qC0eKCGFHk1yLCFsUogsf5YBExhxxCkt3V486uH6u4E8M3AutYLOIkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=lMPHODr1QM-zXIeMwGjlkG1Wf8A8D6_f76CiVwN2sIP2ptp4RO1me1TrKbliZak7HCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <!-- REIHL -->
+  <div class="family-header">Familie Reihl</div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Heiko Reihl</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=Cl42D5pd6ycq81rNdPj4f2SLGI4KdceEBNqFxXrdoKcucarZ0F1nNlArUk88sxpZkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=NJgCJcD6-KV8c7hm8MAvkV_8kipsrgB7aWBmMATQguX9SB3D2rFTX_beAp8--LjFHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Daniela Reihl</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=v_XXiwXHoqB6DKdFqTjo4ftaNgv6K-EyYMJaWJD3I4KanXEKtiXn3cr1gxkeDS38kNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=Yp8N1eTIxhsa0-A36XPkR4dBrp02eJ7AP8W9xH-IcFC4XXrvM2LkTIDnB1QlbZckHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Ole Reihl</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=tkvi9mOYu8WPgg0rNNAoguARFkXIDfU4Q1lOpc1ClCu4kDs94Q9zXX56FftCnLe8kNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=bXneELd-UNcB3sIb3U_hVpoet7vKgUa0mqA0Xp_zbCTb-gPxcze5jigg65Zz3Ko4HCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Jule Reihl</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=QHIr1Nwr1QERHwjToVCiFNO0AqzT4f7grM5--y2WqD6C-THYozHEqFUMxkbT81GKkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=vEuY-4v4dvJzrrelFq-o1A_aENTA9zIwqYy-OkrIkRD1amXHq1f1OSM4uY9mfJOuHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <!-- SCHOPPER -->
+  <div class="family-header">Familie Schopper</div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Florian Schopper</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=Phext9EpUBJSo9e0a3O--KhkE_CC68EsI_fuMV4S8EJJMchE4WBt39ZqPeb5PRCfkNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=o2rgMfb4m5tu7AnId9oD8dDRGbc7xxaESf2IMgUuloC46xspFIRq48ye-O1p6P2HHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+  <div class="guest-card">
+    <div class="guest-info"><div class="guest-name">Maria Schopper</div></div>
+    <div class="btns">
+      <a class="btn btn-pass" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=MP9gfsuJxKbqmL3NDKu1ASm0yJG6ATA3AKKgN7o2RRUMybakrV29nQi8A6dxOp6skNHoxVA6ASjHizIt8pUfqw">Pass</a>
+      <a class="btn btn-pdf" href="https://card.feratel.com/ccardsgp/CCInterfaceServlet/getBulkPDF?c=koJqfigyFgf2zx-BZ3yZVYzcq6mpFFdFMVk9tL02SgH20YfCdNL6QjIjGsMdklq6HCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6kuEQ8ASjiI4afqbal7xJqGAM2xlGKC7YVGacYcM-ZFk">PDF</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  Südtirol Guest Pass · Passeiertal 2026<br>
+  <a href="https://guestpass.suedtirol.info/de/faq">FAQ</a> · <a href="mailto:support.guestpass@moko.bz.it">Support</a>
+</footer>
+
+</body>
+</html>
